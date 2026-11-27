@@ -60,10 +60,10 @@ Features will be marked complete as they are implemented and tested.
 
 **Aditya Raj**
 
-B.Tech Computer Science & Engineering
+2nd Year | Computer Science & Engineering
 
 GitHub: [@aadiverse09](https://github.com/aadiverse09)
 
 ---
 
-* CANTEENX — Smart Food. Zero Queue. *
+*CANTEENX — Smart Food. Zero Queue.*
